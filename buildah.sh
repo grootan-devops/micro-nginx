@@ -3,7 +3,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-tags depName=nginx/nginx extractVersion=^release-(?<version>.+)$
-NGINX_VERSION="1.31.6"
+NGINX_VERSION="1.31.10"
 NGINX_RPM_FILE_NAME="nginx.rpm"
 buildah config --env "NGINX_VERSION=${NGINX_VERSION}" "${BASE_CONTAINER}"
 
