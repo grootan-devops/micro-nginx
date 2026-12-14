@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.5] - 2026-12-14
+
+### Changed
+
+- Updated [`nginx/nginx`](https://github.com/nginx/nginx) from [`1.31.10` to `1.31.11`](https://github.com/nginx/nginx/releases/tag/1.31.11)
+
 ## [1.2.4] - 2026-12-03
 
 ### Changed
